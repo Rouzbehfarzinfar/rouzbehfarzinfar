@@ -1,0 +1,35 @@
+==================================================================
+ GMH Fleet Services Inc. — Pay Statement
+ 5261 Bradco Boulevard, Mississauga, Ontario L4W 2A6
+ Recalculated at $40.00/hour        [PROJECTED — estimated hours]
+------------------------------------------------------------------
+ Employee: Farzinfard, Rouzbeh
+ 159 CLIFFWOOD RD, North York, Ontario, M2H2E3, Canada
+
+ Pay Period : Jun 16, 2026 to Jun 30, 2026
+ Pay Date   : Jul 01, 2026
+ Pay Rate   : $40.00 per hour
+ Statement format: Wagepoint overview
+ Note: Not uploaded; hours estimated at documented ~79.10 hr/period average.
+------------------------------------------------------------------
+ EARNINGS                     Hours          Amount
+   Regular Pay                79.10     $  3,163.85
+   Total                      79.10     $  3,163.85
+------------------------------------------------------------------
+ DEDUCTIONS                                  Amount
+   Federal Income Tax                      $    349.95
+   Provincial Income Tax (ON)              $    187.72
+   Canada Pension Plan (CPP)               $    179.57
+   Employment Insurance (EI)               $     51.57
+   Total Deductions                        $    768.81
+------------------------------------------------------------------
+ NET PAY                                   $  2,395.04
+------------------------------------------------------------------
+ Basis of figures:
+   Gross = 79.10 hrs x $40.00 = $3,163.85
+   EI    = 1.63% x $3,163.85 = $51.57
+   CPP   = 5.95% x ($3,163.85 - $145.83) = $179.57
+   Federal & Ontario tax: CRA 2026 payroll formula
+     (semi-monthly, calibrated to reproduce the actual $26/hr
+      stubs to the cent).
+==================================================================
