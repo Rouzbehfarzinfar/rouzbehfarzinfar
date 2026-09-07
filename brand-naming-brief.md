@@ -217,4 +217,24 @@ These weren't nailed down yet — fill in or tell the copywriter to treat as ope
 
 ---
 
+## Appendix A — Sample names (reference only, NOT a shortlist)
+
+These are **illustrative examples to show the *style and caliber* I'm after** — brandable, short, evocative of SEO/search/growth. They are **not** my chosen shortlist; generating and vetting the real candidates is your job. I ran a live `.com` availability check (Sept 2026) so the reference is grounded in reality.
+
+**Key finding for you:** every "clean and obvious" brandable SEO `.com` I tried is **already registered** — serpcraft, rankforge, clearrank, indexly, signalpeak, rankwild, serpwise, rankatlas, and ~40 others were all taken. This is direct evidence for the §8 recommendation: the winning name will almost certainly be an **invented / fused coinage**, not an obvious word pairing.
+
+| Sample name | Domain | `.com` status | The idea | My note |
+|---|---|---|---|---|
+| **SerpVine** | serpvine.com | ✅ Available | "SERP" + "vine" — organic growth climbing the rankings | Strongest of the set: short, on-theme, brandable, scales to a team |
+| **SearchMason** | searchmason.com | ✅ Available | A craftsman who *builds* search visibility | Authority + craft; reads well as an agency name |
+| **PeakCrawl** | peakcrawl.com | ✅ Available | Crawl your way to the peak of the SERPs | Insider "crawl" wink; credible-with-a-smile |
+| **RiseCrawl** | risecrawl.com | ✅ Available | Rising through the rankings | Momentum + a clear SEO cue |
+| **CrawlCanyon** | crawlcanyon.com | ✅ Available | Crawl metaphor with a vivid place-name feel | Memorable; a touch long |
+| **Verdant** | verdant**seo**.com | ⚠️ `verdant.com` taken | "Verdant" = lush, thriving growth | Lovely root word, but only the `+seo` domain is free — shows the trade-off |
+| **SerpToro** | serptoro.com | ✅ Available | — | ⚠️ **Cautionary example:** too close to *SparkToro*. Included to show what to *avoid* — don't shadow an existing SEO brand |
+
+**How to read this table:** the value is the *shape* of these names (2 syllables-ish, brandable, an SEO/growth metaphor, a real `.com`), not the specific words. Bring me 8–12 fresh candidates at this caliber or better, with the same live availability + handle checks (§11).
+
+---
+
 *Contact: Rouzbeh Farzinfar · rouzbehfarzinfar@gmail.com*
