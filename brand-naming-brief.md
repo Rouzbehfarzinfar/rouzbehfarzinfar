@@ -9,9 +9,9 @@
 
 ## 1. TL;DR (read this first)
 
-I'm an SEO expert launching my own website. Today it's a **personal brand** — I'll publish SEO content (articles and courses) and sell my SEO services through it. But I want a **brandable, ownable name**, not a literal keyword string, because the plan is for this to grow into an **agency or team** down the road. The name has to work for one person *now* and for a company *later*.
+I'm an SEO expert launching my own website. Today it's a **personal brand** — I'll publish SEO content (articles and courses) and sell my SEO services through it. But I want a **brandable, ownable name**, not a literal keyword string, because the plan is for this to grow into an **agency or team** down the road. The name has to work for one person *now* and for a company *later*, and it needs to land a clean domain.
 
-Think **SparkToro, Clearscope, Surfer** — brandable, memorable, credible in the SEO/marketing world — rather than **techseo.pro** or **holisticseo.digital**, which are descriptive but don't scale into a company brand or land a clean `.com`.
+I admire a range of names in my space (listed in §6) — I'm **not** asking you to copy or echo any of them, and I'm not handing you words or themes to build from. I want your fresh thinking. Consider the examples the *flavour* of what resonates with me, nothing more.
 
 **What I need from you:** a shortlist of naming options (see Deliverables, §11) with rationale, and your help resolving one genuine tension in my requirements (see §8).
 
@@ -33,9 +33,9 @@ Think **SparkToro, Clearscope, Surfer** — brandable, memorable, credible in th
 
 In priority order, the name should:
 
-1. **Be brandable and ownable** — a distinct brand, not a generic keyword phrase that blends in with every other "___SEO" site.
+1. **Be brandable and ownable** — a distinct brand that stands on its own.
 2. **Scale from solo to agency** — read well as both "my personal brand" today and "[Name] — SEO agency / team" tomorrow. No first-name lock-in, no "I/me/my" constructions that break when a team joins.
-3. **Signal credibility in SEO/marketing** — instantly at home among industry names; a marketer should feel it belongs in the space.
+3. **Signal credibility in SEO/marketing** — feel at home among industry names; a marketer should sense it belongs in the space.
 4. **Be memorable and easy** — easy to say, spell, and remember after hearing it once (podcast test: someone hears it on a podcast and can find it later).
 5. **Have a clean, available domain and handles** — ideally the exact-match `.com` (see §8 on the tension here).
 
@@ -60,19 +60,17 @@ The name must earn respect from tier 1 *and* not intimidate or confuse tier 2.
 
 ---
 
-## 6. Positioning & competitive landscape
+## 6. Names I admire (context, not a template)
 
-I gave the copywriter a set of sites I admire / that live in my space. They map to **three naming styles** — this is the single most useful input in the brief, so here's the read:
+Here are sites in my space whose names I like. Every one of these is a name I admire — I've grouped them only to show the **range** I respond to, not to rank the styles or steer you toward any one of them:
 
-| Style | Examples | What it does | Fit for me |
-|---|---|---|---|
-| **Descriptive / keyword** | holisticseo.digital, techseo.pro, seranking.com, seroundtable.com | Says what it is up front; SEO-keyword-forward; often forced onto a non-`.com` TLD | Good for instant clarity, **weak for a brand that becomes an agency**; hard to own; rarely a clean `.com` |
-| **Brandable / metaphor** | surferseo.com, clearscope.io, sparktoro.com, searchable.com, marketingsyrup.com | A real, coined, or metaphorical word that becomes *the brand*; distinctive and ownable | **Strongest fit** for my "scale into a company" goal — this is where SparkToro, Clearscope and Surfer live |
-| **Personal / founder brand** | ipullrank.com, growth-memo.com, seofomo.co | Built around a person or a signature phrase; strong voice and personality | Great for a personal brand *now*, but can be harder to hand off to a team later (though iPullRank shows it can scale) |
+| Style | Examples | Character |
+|---|---|---|
+| **Descriptive / keyword** | holisticseo.digital, techseo.pro, seranking.com, seroundtable.com | Clear and self-explanatory; says what the site is about up front |
+| **Brandable / metaphor** | surferseo.com, clearscope.io, sparktoro.com, searchable.com, marketingsyrup.com | A real, coined, or metaphorical word that becomes *the brand* |
+| **Personal / founder brand** | ipullrank.com, growth-memo.com, seofomo.co | Built around a person or a signature phrase; strong voice and personality |
 
-**My read for you:** I lean toward the **brandable / metaphor** style, possibly with a light SEO or growth/search connotation, because that's what scales from me to a team and is most likely to land a `.com`. But I'm open — surprise me if a personal or hybrid name is stronger. See §8 for the constraint tension this creates.
-
-**Names I admire (verbatim list I provided):**
+**Full list (verbatim, as I sent it):**
 - https://www.holisticseo.digital/
 - https://www.seroundtable.com/
 - https://techseo.pro/
@@ -87,7 +85,7 @@ I gave the copywriter a set of sites I admire / that live in my space. They map 
 - https://sparktoro.com/
 - https://marketingsyrup.com/
 
-**What I like about them (my instinct):** short, confident, either a smart metaphor (Surfer, Clearscope, SparkToro) or a memorable personality (SEO FOMO, iPullRank). They sound like brands you'd trust and remember.
+**What I like about them:** they're confident and memorable, and they sound like brands you'd trust in this industry. That's the *feeling* I'm after — the specific direction, words, and mechanics are yours to invent. Don't feel boxed into any style above; if the strongest idea is one none of these examples would predict, even better.
 
 ---
 
@@ -98,7 +96,7 @@ I selected a broad range on purpose — I want the name to be able to flex, but 
 1. **Modern & minimal** — clean, sharp, tech-forward; short and uncluttered. *(Primary)*
 2. **Bold & premium** — confident, credible, high-end; sounds like an authority. *(Primary)*
 3. **Warm & human** — approachable and trustworthy, not corporate or cold. *(Secondary — keep the brand from feeling like a faceless agency)*
-4. **Playful & clever** — a bit of wit is welcome (see SEO FOMO, Marketing Syrup), but **never at the expense of credibility** with tier-1 pros. *(Use sparingly)*
+4. **Playful & clever** — a bit of wit is welcome, but **never at the expense of credibility** with tier-1 pros. *(Use sparingly)*
 
 **Net:** modern, confident, and credible first; warmth and cleverness as seasoning, not the main dish.
 
@@ -106,19 +104,17 @@ I selected a broad range on purpose — I want the name to be able to flex, but 
 
 ## 8. ⚠️ The one tension to resolve (please weigh in)
 
-I checked three things that partly pull against each other:
+I asked for three things that partly pull against each other:
 
 - **`.com` must be available** (exact-match preferred)
 - **Short (1–2 words)**
 - **Keep it descriptive** (name hints at what the site does)
 
-In practice, **short + descriptive + exact `.com`** is nearly impossible in SEO — every literal SEO keyword `.com` is long gone (that's exactly why the sites above use `.digital`, `.pro`, `.science`, `.co`, `.io`). So I need your expert judgment on the trade-off. My **preferred resolution**, unless you argue otherwise:
+In practice, **short + descriptive + exact `.com`** is very hard to get in SEO — most obvious SEO-related `.com` domains are already registered (that's part of why several sites in my list use `.digital`, `.pro`, `.science`, `.co`, `.io`). So this is a genuine trade-off, and I'd value your expert judgment on it.
 
-> **Prioritize brandable + short + clean `.com` over literal descriptiveness.** Let the name be *evocative* of SEO/search/growth rather than a literal keyword. I'd rather own `[brand].com` outright than force a keyword onto a weird TLD.
+> **My instinct — but you're the expert, so push back if you disagree:** lean toward a brandable name that can secure a clean `.com`, letting it be *evocative* rather than literally descriptive. I'd rather own `[brand].com` outright than force a keyword onto a less familiar TLD. But if you can make a strong case for a descriptive name, I'm genuinely listening.
 
-If you strongly believe a descriptive name is better for my case, make that argument with examples — I'm listening. But default to the resolution above.
-
-**Domain priority:** `.com` strongly preferred. If a great brandable name only has `.io`/`.co`/`.so` available, present it anyway and flag the trade-off — don't silently drop it.
+**Domain priority:** `.com` strongly preferred. If a great name only has `.io`/`.co`/`.so` available, present it anyway and flag the trade-off — don't silently drop it. Expect that the winning name may well be an **invented or unexpected word**, simply because that's where clean `.com`s still exist.
 
 ---
 
@@ -126,11 +122,11 @@ If you strongly believe a descriptive name is better for my case, make that argu
 
 Every proposed name should pass this checklist:
 
-- [ ] **Brandable & ownable** — not a generic keyword string.
+- [ ] **Brandable & ownable** — a distinct brand that stands on its own.
 - [ ] **Scales solo → agency** — works with "[Name]" as a company, no first-person lock-in.
 - [ ] **Short & sayable** — ideally 1–2 words / ≤ 3 syllables; passes the "say it out loud on a call" test.
 - [ ] **Spellable** — someone can type it correctly after hearing it once (avoid tricky spellings unless the payoff is huge).
-- [ ] **Credible in SEO/marketing** — belongs alongside the admired list.
+- [ ] **Credible in SEO/marketing** — feels at home in the industry.
 - [ ] **Domain available** — exact-match `.com` preferred; note what's actually free.
 - [ ] **Handles available** — check X/Twitter, LinkedIn, Instagram for at least a close match.
 - [ ] **Clean** — no unfortunate meanings, existing big trademarks, or awkward abbreviations/acronyms.
@@ -138,17 +134,11 @@ Every proposed name should pass this checklist:
 
 ---
 
-## 10. Directions to explore (idea starters — not prescriptive)
+## 10. Creative latitude
 
-Feel free to range across these; I'm not wedded to any:
+I'm **deliberately not** giving you a word list, themes, or seed keywords — I'd rather you come at this fresh and bring me directions I wouldn't have thought of myself. Explore whatever territory feels promising: real words, invented or fused coinages, metaphors, unexpected angles from outside the SEO world entirely.
 
-- **Search / SEO metaphors:** signal, index, crawl, rank, serp, query, north-star, compass, summit, peak, ascend, orbit, spark, beacon, lighthouse.
-- **Growth / momentum:** growth, lift, momentum, trajectory, upshift, tailwind, current.
-- **Craft / authority:** forge, atlas, meridian, keystone, benchmark, canon.
-- **Coined / invented words** in the spirit of *SparkToro* / *Clearscope* — two ideas fused into one ownable word.
-- **Light SEO tag** — a brandable root optionally paired with a subtle SEO/search cue (only if it stays short and clean).
-
-> Note: the words above are **thought-starters to spark directions**, not a shortlist — many will be taken or trademarked. I'm counting on you to generate original candidates and verify availability.
+The only guardrails are the **criteria in §9** and the **tone in §7**. Within those, surprise me.
 
 ---
 
@@ -156,15 +146,15 @@ Feel free to range across these; I'm not wedded to any:
 
 Please deliver:
 
-1. **A shortlist of 8–12 candidate names**, grouped by direction/style.
+1. **A shortlist of 8–12 candidate names.**
 2. For **each name**:
    - The name + suggested domain (and the TLD that's actually available).
    - A one-line **rationale** — what it means / why it fits.
    - **Availability check** — exact `.com` status (and closest alternatives), plus social handle availability.
    - Any **risk flags** — trademark concerns, pronunciation/spelling issues, unfortunate meanings.
 3. **Your top 3 recommendations**, ranked, with a short "why this wins" for each.
-4. **(Optional but appreciated)** a **tagline / one-line descriptor** for the top pick or two — a short line that adds the SEO/services context the brandable name leaves implicit (e.g., what "[Name]" *does*). *[Rouzbeh: confirm whether you want taglines — see Open Items.]*
-5. A one-paragraph note on the **§8 tension** — do you agree with prioritizing brandable + `.com`, or do you recommend descriptive? Say why.
+4. **(Optional but appreciated)** a **tagline / one-line descriptor** for the top pick or two — a short line that adds the SEO/services context an evocative name leaves implicit. *[Rouzbeh: confirm whether you want taglines — see Open Items.]*
+5. A one-paragraph note on the **§8 tension** — what would you prioritize (brandable + `.com`, or more descriptive), and why?
 
 **Format:** a simple doc or spreadsheet is fine. Rationale matters more than volume — I'd rather have 10 sharp options than 40 filler ones.
 
@@ -177,10 +167,10 @@ Please deliver:
 - Give me names I can grow into as a company.
 - Verify domain + handle availability before recommending.
 - Show your reasoning.
+- Bring me ideas from outside the obvious — I want range.
 
 **Don't:**
-- Don't hand me literal keyword mashups (e.g., "BestSEOPro", "TopRankSEO").
-- Don't force a keyword onto an odd TLD just to be descriptive.
+- Don't hand me generic keyword mashups (e.g., "BestSEOPro", "TopRankSEO").
 - Don't box me into one city, one service, or "solo consultant only."
 - Don't propose names with obvious trademark conflicts or hard-to-spell traps.
 - Don't over-index on the playful/clever tone — credibility comes first.
@@ -214,26 +204,6 @@ These weren't nailed down yet — fill in or tell the copywriter to treat as ope
 - **Must-include / must-avoid words or themes:** _[any word that has to be in, or absolutely out?]_
 - **My own name in play?** Is "Rouzbeh Farzinfar" (or a variant) a candidate, or definitely not? _[lean: not the brand name, since it should scale to a team — but open to a founder-brand angle if it's strong]_
 - **Trademark depth:** casual availability check, or formal trademark screening? _[default: casual check now; formal screening only on the finalist]_
-
----
-
-## Appendix A — Sample names (reference only, NOT a shortlist)
-
-These are **illustrative examples to show the *style and caliber* I'm after** — brandable, short, evocative of SEO/search/growth. They are **not** my chosen shortlist; generating and vetting the real candidates is your job. I ran a live `.com` availability check (Sept 2026) so the reference is grounded in reality.
-
-**Key finding for you:** every "clean and obvious" brandable SEO `.com` I tried is **already registered** — serpcraft, rankforge, clearrank, indexly, signalpeak, rankwild, serpwise, rankatlas, and ~40 others were all taken. This is direct evidence for the §8 recommendation: the winning name will almost certainly be an **invented / fused coinage**, not an obvious word pairing.
-
-| Sample name | Domain | `.com` status | The idea | My note |
-|---|---|---|---|---|
-| **SerpVine** | serpvine.com | ✅ Available | "SERP" + "vine" — organic growth climbing the rankings | Strongest of the set: short, on-theme, brandable, scales to a team |
-| **SearchMason** | searchmason.com | ✅ Available | A craftsman who *builds* search visibility | Authority + craft; reads well as an agency name |
-| **PeakCrawl** | peakcrawl.com | ✅ Available | Crawl your way to the peak of the SERPs | Insider "crawl" wink; credible-with-a-smile |
-| **RiseCrawl** | risecrawl.com | ✅ Available | Rising through the rankings | Momentum + a clear SEO cue |
-| **CrawlCanyon** | crawlcanyon.com | ✅ Available | Crawl metaphor with a vivid place-name feel | Memorable; a touch long |
-| **Verdant** | verdant**seo**.com | ⚠️ `verdant.com` taken | "Verdant" = lush, thriving growth | Lovely root word, but only the `+seo` domain is free — shows the trade-off |
-| **SerpToro** | serptoro.com | ✅ Available | — | ⚠️ **Cautionary example:** too close to *SparkToro*. Included to show what to *avoid* — don't shadow an existing SEO brand |
-
-**How to read this table:** the value is the *shape* of these names (2 syllables-ish, brandable, an SEO/growth metaphor, a real `.com`), not the specific words. Bring me 8–12 fresh candidates at this caliber or better, with the same live availability + handle checks (§11).
 
 ---
 
